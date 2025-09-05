@@ -1,0 +1,89 @@
+.moneyDetails-container {
+  display: flex;
+  gap: 20px; /* spacing between cards */
+  flex-wrap: wrap; /* responsive */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.moneyCard-balance,
+.moneyCard-income,
+.moneyCard-expense {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 250px;
+  height: 140px;
+  border-radius: 15px;
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.moneyCard-balance {
+  border: 2px solid #84cc16;
+  background-color: #ecfccb;
+}
+
+.moneyCard-income {
+  border: 2px solid #06b6d4;
+  background-color: #cffafe;
+}
+
+.moneyCard-expense {
+  border: 2px solid #7c3aed;
+  background-color: #ede9fe;
+}
+
+.img {
+  width: 100px;
+  height: 100px;
+  margin-right: 15px;
+}
+
+.moneyCard-balance p,
+.moneyCard-income p,
+.moneyCard-expense p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #475569;
+}
+
+.moneyCard-balance h1,
+.moneyCard-income h1,
+.moneyCard-expense h1 {
+  margin: 5px 0 0 0;
+  font-size: 22px;
+  font-weight: bold;
+  color: #1e293b;
+}
+
+/* Existing styles above... */
+
+/* 📱 Responsive layout */
+@media screen and (max-width: 768px) {
+  .moneyDetails-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .moneyCard-balance,
+  .moneyCard-income,
+  .moneyCard-expense {
+    min-width: 100%;
+    height: auto;
+    padding: 15px;
+  }
+
+  .img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .moneyCard-balance h1,
+  .moneyCard-income h1,
+  .moneyCard-expense h1 {
+    font-size: 18px;
+  }
+}
